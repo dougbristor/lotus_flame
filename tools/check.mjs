@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT · (c) 2026 Doug Bristor · https://github.com/dougbristor/lotus_flame
 // Lotus nebula controls. Each arm prints ok/FIRE; each has a planted fault that MUST fire (else the arm is decoration).
 //  G  GPU float32 eval vs CPU float64 mirror: position err/R p99 < 1e-4, Σ rel err p99 < 1e-2.   PLANT: CPU seed+1
 //  J  analytic Jacobian (IFS chain + final map) vs central finite difference, rel err p99 < 1e-5.  PLANT: DFᵀ per step

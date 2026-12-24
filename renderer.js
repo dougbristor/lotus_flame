@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT · (c) 2026 Doug Bristor · https://github.com/dougbristor/lotus_flame
 // renderer.js: Lotus nebula GL passes (bones). Eval (one texel = one point: position, Σ, colour, flatness) → instanced
 // b-splats into a float sum → flame log-density tone map. No UI, no page state: every pass takes a plain state object.
 //

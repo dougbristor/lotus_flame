@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT · (c) 2026 Doug Bristor · https://github.com/dougbristor/lotus_flame
 // ply.js: 3DGS .ply writer (bones). Each splat's Σ (the displayed J Σ_A Jᵀ × size²) → eigen (Jacobi) → log scale and a
 // rotation quaternion (w, x, y, z); colour → SH DC term. Binary little endian, the property set 3DGS viewers read.
 import { palCPU } from './ifs.js';

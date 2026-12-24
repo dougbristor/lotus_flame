@@ -1,0 +1,4 @@
+# Lines the project's publish check would stop, each with the reason why it is fine. Read by that check.
+README.md | deny:localhost:# then open http://localhost:8000/ in your browser | tells a reader how to open their own copy; no address of ours
+tools/check.mjs | deny:private IP:if (!REMOTE) await new Promise(r => server.listen(0, '127.0.0.1', r)); | the check serves this folder to itself on the reader's own machine
+tools/check.mjs | deny:private IP:const BASE = REMOTE ? REMOTE.replace(/\/?$/, '/') : `http://127.0.0.1:${server.address().port}/`; | the address of that same private server

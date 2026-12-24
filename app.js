@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT · (c) 2026 Doug Bristor · https://github.com/dougbristor/lotus_flame
 // app.js: Lotus nebula WEB page (glue: panel, keyframes, meter UI, export button, hooks). Bones: ifs.js, renderer.js, ply.js.
 // Eval pass (one texel = one point: position, Σ, colour, flatness) → instanced splats into a
 // float sum → flame tone map. Re-evaluated whenever a parameter changes; addresses stay fixed, so points roll.

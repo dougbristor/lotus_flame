@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this, please cite it."
+title: "lotus_flame"
+authors:
+  - family-names: Bristor
+    given-names: Doug
+    email: dougbristor@gmail.com
+repository-code: "https://github.com/dougbristor/lotus_flame"
+license: MIT

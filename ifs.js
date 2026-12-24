@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT · (c) 2026 Doug Bristor · https://github.com/dougbristor/lotus_flame
 // ifs.js: Lotus nebula. A 4-D IFS flame evaluated per point from a FIXED ADDRESS, with the Jacobian of the outer maps.
 // No Bristorian algebra anywhere: plain R^4 affine maps + flame variations. The CPU float64 mirror (evalCPU) and
 // the GLSL (EVAL_FS) are written side by side and must stay in step; tools/check.mjs compares them.
@@ -227,7 +228,7 @@ export function eig3([a00, a01, a02, a11, a12, a22]) {
 }
 
 // ---------- GLSL ----------
-const HDR = '#version 300 es\nprecision highp float;\nprecision highp int;\n';
+const HDR = '#version 300 es\n// (c) 2026 Doug Bristor, https://github.com/dougbristor/lotus_flame, MIT\nprecision highp float;\nprecision highp int;\n';
 export const FULL_VS = HDR + 'void main(){vec2 p=vec2((gl_VertexID<<1)&2,gl_VertexID&2);gl_Position=vec4(p*2.-1.,0,1);}';
 
 export const EVAL_FS = HDR + `
